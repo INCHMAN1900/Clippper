@@ -1,12 +1,6 @@
 # Clippper
 
-**Manage window layouts with less effort and more efficiency.**
-
 Clippper is a lightweight, native macOS window manager that lets you organize windows without memorizing dozens of shortcuts or creating complex configurations.
-
-![Clippper](assets/cover.png)
-
----
 
 ## How Clippper Works: Clips
 
